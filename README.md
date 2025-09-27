@@ -1,15 +1,38 @@
-## Hi there 👋
+##  Hello, i'm Naomi
 
-**NaomiS-ara/NaomiS-ara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome!
+¡Bienvenida!
+добро пожаловать!
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on myself
-- 🌱 I’m currently learning VS code
-- 👯 I’m looking to collaborate on stuff
-- 🤔 I’m looking for help!!!
-- 💬 Ask me about the current state of our governemnt
-- 📫 How to reach me: dont
-- 😄 Pronouns: She/her/hers
-- ⚡ Fun fact: I'm an infj
+
+
+
+
+𝐍𝐨𝐰 𝐥𝐨𝐚𝐝𝐢𝐧𝐠...
+
+
+
+
+
+𓆝 𓆟 𓆞 𓆝
+
+                            
+
+
+
+ 𓋜 I’m currently; A student a the Marcy lab school completing a Software Engineering fellowship
+
+
+ꫂ❁ I'm Getting familiar with VS code
+
+ꫂ❁ I’m looking to collaborate on projects that help the welfare of communities + finance 
+
+ꫂ❁ I’m looking for study tips
+
+ꫂ❁ Other interest include music + learning languages such as spanish, russian and javascript
+
+ꫂ❁ How to reach me: dont! if..you must then: naomispencer101@gmail.com
+
+ꫂ❁ Fun fact: I hate coffee
 
