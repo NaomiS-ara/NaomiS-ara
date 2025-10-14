@@ -32,7 +32,7 @@ Welcome!
 
 ꫂ❁ Other interest include music + learning languages such as spanish, russian and javascript
 
-ꫂ❁ How to reach me: dont! if..you must then: naomispencer101@gmail.com
+ꫂ❁ How to reach me: dont! but if you really need to then: naomispencer101@gmail.com
 
 ꫂ❁ Fun fact: I hate coffee
 
